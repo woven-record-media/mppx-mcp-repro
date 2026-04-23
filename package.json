@@ -1,0 +1,14 @@
+{
+  "name": "mppx-mcp-repro",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal reproducers for two bugs in mppx 0.6.3's --mcp mode",
+  "scripts": {
+    "bug1": "node bug1-exit-race.mjs",
+    "bug2": "node bug2-tool-null.mjs"
+  },
+  "dependencies": {
+    "mppx": "0.6.3"
+  }
+}
